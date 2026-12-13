@@ -5,8 +5,16 @@
     <link>https://edwardqiu1976.github.io</link>
     <description>在这里记录思考，分享探索与成长</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 14 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://edwardqiu1976.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>发布测试</title>
+      <link>https://edwardqiu1976.github.io/posts/publish-test-2026-12-13.html</link>
+      <guid isPermaLink="true">https://edwardqiu1976.github.io/posts/publish-test-2026-12-13.html</guid>
+      <description>这是一篇发布链路测试帖，验证博客能否正常更新，稍后删除。</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>测试</category>
+    </item>
     <item>
       <title>Hermes Agent vs OpenClaw 横纵分析法深度研究报告</title>
       <link>https://edwardqiu1976.github.io/posts/hermes-agent-vs-openclaw横纵分析法深度研究报告.html</link>
@@ -56,20 +64,20 @@
       <category>技术实践</category>
     </item>
     <item>
-      <title>技术越强，为什么人越需要保持清醒</title>
-      <link>https://edwardqiu1976.github.io/posts/技术越强为什么人越需要保持清醒.html</link>
-      <guid isPermaLink="true">https://edwardqiu1976.github.io/posts/技术越强为什么人越需要保持清醒.html</guid>
-      <description>当我们把越来越多的认知任务交给技术，我们似乎正在失去某种更本质的东西。技术越强大，人类越需要保持清醒。</description>
-      <pubDate>Mon, 30 Mar 2026 00:00:00 +0000</pubDate>
-      <category>思考</category>
-    </item>
-    <item>
       <title>开启我的个人博客</title>
       <link>https://edwardqiu1976.github.io/posts/hello-world.html</link>
       <guid isPermaLink="true">https://edwardqiu1976.github.io/posts/hello-world.html</guid>
       <description>这是我的第一篇博客文章。使用 GitHub Actions 自动构建，让写作更专注。</description>
       <pubDate>Mon, 30 Mar 2026 00:00:00 +0000</pubDate>
       <category>随笔</category>
+    </item>
+    <item>
+      <title>技术越强，为什么人越需要保持清醒</title>
+      <link>https://edwardqiu1976.github.io/posts/技术越强为什么人越需要保持清醒.html</link>
+      <guid isPermaLink="true">https://edwardqiu1976.github.io/posts/技术越强为什么人越需要保持清醒.html</guid>
+      <description>当我们把越来越多的认知任务交给技术，我们似乎正在失去某种更本质的东西。技术越强大，人类越需要保持清醒。</description>
+      <pubDate>Mon, 30 Mar 2026 00:00:00 +0000</pubDate>
+      <category>思考</category>
     </item>
   </channel>
 </rss>
